@@ -1,0 +1,16 @@
+# MSPT threshold to trigger automatic lag reduction (50.0ms = 20 TPS)
+mspt-trigger: 38.0
+mspt-recover: 30.0
+
+view-distance:
+  enabled: true
+  min-view-distance: 5
+  max-view-distance: 10
+  min-simulation-distance: 4
+  max-simulation-distance: 8
+
+cleanup:
+  enabled: true
+  max-dropped-items-per-world: 400
+  max-mobs-per-chunk: 24
+  unload-unused-chunks: true

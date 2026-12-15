@@ -1,0 +1,10 @@
+name: PaperLagReducer
+version: '${project.version}'
+main: com.server.lagreducer.PaperLagReducerPlugin
+api-version: '1.21'
+description: Silent Paper server lag reducer with dynamic MSPT scaling and zero chat messages.
+
+permissions:
+  paperlagreducer.admin:
+    description: Allows running /lagreducer commands.
+    default: op

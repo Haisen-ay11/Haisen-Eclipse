@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "haisen",
+  "version": "${version}",
+  "name": "Haisen Mod",
+  "description": "Haisen custom mod bundle for Minecraft 1.21.11 through 26.4.",
+  "authors": [
+    "Haisen"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.haisen.mod.HaisenMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": ">=1.21.11 <=26.4"
+  }
+}
