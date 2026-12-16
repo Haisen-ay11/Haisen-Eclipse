@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.haisen'
+version = '1.0.0-1.21.11-26.4'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
+
+jar {
+    archiveBaseName = 'HaisenMod'
+}
