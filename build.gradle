@@ -1,3 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# 1. Move the pluginManagement block from the bottom of build.gradle into settings.gradle
+cat << 'EOF' > settings.gradle
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'HaisenMod'
+EOF
+
+# 2. Write build.gradle without the misplaced pluginManagement block
+cat << 'EOF' > build.gradle
 plugins {
     id 'java'
 }
@@ -22,3 +43,6 @@ tasks.withType(JavaCompile).configureEach {
 jar {
     archiveBaseName = 'HaisenMod'
 }
+EOF
+
+echo "Updated settings.gradle and build.gradle."
